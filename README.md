@@ -26,3 +26,7 @@ This repository belongs to the CSG family in abstractica-org, coordinated by the
 - [Knowledge tree](knowledge/)
 - [Open decisions](decisions/)
 - [For AI sessions](CLAUDE.md)
+
+## Licence
+
+Apache License 2.0 — see LICENSE. Copyright 2022-2026 Tog Grundtvig.
